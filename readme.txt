@@ -4,7 +4,7 @@ Tags: product bundles, product bundle, bundles, bundle discount, frequently boug
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.12
+Stable tag: 1.1.13
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -123,6 +123,9 @@ Bundle does not connect to any external services. It makes no remote API calls a
 Bundaro is fully translatable and ships the `bundaro.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.13 =
+* Removed an unused field from the PRO notice config that still carried old release wording.
 
 = 1.1.12 =
 * PRO notice on the settings screen: plainer wording and plain quotes in the feature cards.
