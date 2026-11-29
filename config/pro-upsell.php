@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 49,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'The features below ship in the current PRO release.',
-        'pl' => 'Poniższe funkcje są dostępne w bieżącym wydaniu PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Product-search picker', 'desc' => 'Build bundles with WooCommerce\'s native product search, pick from the catalogue instead of typing IDs.'],
