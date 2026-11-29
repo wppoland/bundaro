@@ -22,7 +22,7 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Product-search picker', 'desc' => 'Build bundles with WooCommerce\'s native product search, pick from the catalogue instead of typing IDs.'],
-            'pl' => ['title' => 'Wyszukiwarka produktów', 'desc' => 'Buduj pakiet przez natywną wyszukiwarkę WooCommerce, wybieraj produkty z katalogu zamiast wpisywać identyfikatory.'],
+            'pl' => ['title' => 'Wyszukiwarka produktów', 'desc' => 'Buduj pakiet przez wbudowaną wyszukiwarkę produktów WooCommerce, wybieraj produkty z katalogu zamiast wpisywać identyfikatory.'],
         ],
         [
             'en' => ['title' => 'Fixed bundle price', 'desc' => 'Set one total price for the bundle, the cart adjusts automatically regardless of the sum of line items.'],
@@ -38,15 +38,15 @@ return [
         ],
         [
             'en' => ['title' => 'Mix-and-match', 'desc' => 'Let customers pick a set number of products from a curated pool, the main product is always included.'],
-            'pl' => ['title' => 'Mix-and-match', 'desc' => 'Klient wybiera określoną liczbę produktów z puli, główny produkt zawsze w zestawie, reszta do wyboru na karcie produktu.'],
+            'pl' => ['title' => 'Zestaw do skomponowania', 'desc' => 'Klient wybiera określoną liczbę produktów z puli, główny produkt zawsze w zestawie, reszta do wyboru na karcie produktu.'],
         ],
         [
             'en' => ['title' => 'Bundaro analytics', 'desc' => 'Track views, add-to-cart, conversions and attributed revenue per bundle, WooCommerce > Bundle Analytics.'],
-            'pl' => ['title' => 'Analityka pakietów', 'desc' => 'Wyświetlenia, dodania do koszyka, konwersje i przychód per produkt-pakiet, panel WooCommerce > Bundle Analytics.'],
+            'pl' => ['title' => 'Analityka pakietów', 'desc' => 'Wyświetlenia, dodania do koszyka, konwersje i przychód dla każdego pakietu, w WooCommerce > Bundle Analytics.'],
         ],
         [
             'en' => ['title' => 'Scheduled deals', 'desc' => 'Optional deal start/end dates per bundle, outside the window the box and discounts are off.'],
-            'pl' => ['title' => 'Zaplanowane promocje', 'desc' => 'Opcjonalne daty startu i końca oferty pakietowej, poza oknem pudełko i rabaty są wyłączone.'],
+            'pl' => ['title' => 'Zaplanowane promocje', 'desc' => 'Opcjonalne daty startu i końca oferty pakietowej, poza tym okresem pakiet znika ze strony produktu, a rabaty są wyłączone.'],
         ],
     ],
 ];
