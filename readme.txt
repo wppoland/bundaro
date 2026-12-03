@@ -1,6 +1,6 @@
 === Bundaro - Product Bundles for WooCommerce ===
 Contributors: motylanogha
-Tags: product bundles, product bundle, bundles, bundle discount, frequently bought together
+Tags: bundles, bundle, product bundles, woocommerce product bundle, frequently bought together
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
