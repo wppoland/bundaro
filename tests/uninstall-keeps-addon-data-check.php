@@ -56,6 +56,29 @@ function delete_metadata(string $type, int $id, string $key, string $value = '',
     return true;
 }
 
+$GLOBALS['wpdb'] = new class {
+    public string $options = 'wp_options';
+
+    public function esc_like(string $t): string
+    {
+        return $t;
+    }
+
+    public function prepare(string $q, ...$a): string
+    {
+        return vsprintf(str_replace('%s', "'%s'", $q), $a);
+    }
+
+    public function query(string $q): int
+    {
+        if (str_contains($q, "'_transient_bundle_skipped_variable_%'")) {
+            $GLOBALS['deleted'][] = 'transient:bundle_skipped_variable_';
+        }
+
+        return 0;
+    }
+};
+
 /**
  * uninstall.php declares a function, so each case runs in its own process.
  *
@@ -80,8 +103,8 @@ if (isset($argv[1])) {
 $free  = ['bundaro/bundaro.php' => ['TextDomain' => 'bundaro']];
 $addon = ['any-folder/bundaro-pro.php' => ['TextDomain' => 'bundaro-pro']];
 
-$all  = ['bundle_db_version', 'bundle_settings', 'meta:_bundle_definition', 'user:bundle_pro_banner_dismissed'];
-$kept = ['bundle_db_version', 'bundle_settings', 'user:bundle_pro_banner_dismissed'];
+$all  = ['bundle_db_version', 'bundle_settings', 'meta:_bundle_definition', 'transient:bundle_skipped_variable_', 'user:bundle_pro_banner_dismissed'];
+$kept = ['bundle_db_version', 'bundle_settings', 'transient:bundle_skipped_variable_', 'user:bundle_pro_banner_dismissed'];
 
 $cases = [
     'add-on on disk keeps _bundle_definition'         => [run_uninstall($free + $addon, null), $kept],
