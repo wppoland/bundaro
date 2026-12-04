@@ -122,6 +122,10 @@ Bundle does not connect to any external services. It makes no remote API calls a
 
 Bundaro is fully translatable and ships the `bundaro.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Bundaro stores its settings and each product's bundle definition in your WordPress database; it stores no personal data, sets no cookies and sends nothing off-site. Full details: [plogins.com/bundaro/privacy/](https://plogins.com/bundaro/privacy/)
+
 == Changelog ==
 
 = 1.1.13 =
