@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Bundle, Product Bundles for WooCommerce 0.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bundaro\n"
-"POT-Creation-Date: 2026-10-06T20:16:30+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:45:53+00:00\n"
 "PO-Revision-Date: 2026-07-07 00:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -495,3 +495,9 @@ msgstr ""
 #, php-format
 #~ msgid "od %d zł/rok"
 #~ msgstr "desde %d zł/año"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:405
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
