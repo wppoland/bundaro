@@ -24,11 +24,18 @@ function wp_cache_delete(string $key, string $group): bool { return true; }
 function get_plugins(): array { return ['bundaro/bundaro.php' => ['TextDomain' => 'bundaro']]; }
 function delete_metadata(string $type, int $id, string $key, string $value = '', bool $all = false): void { $GLOBALS['deleted'][] = 'user:' . $key; }
 
+$GLOBALS['wpdb'] = new class {
+    public string $options = 'wp_options';
+    public function esc_like(string $t): string { return $t; }
+    public function prepare(string $q, ...$a): string { return $q; }
+    public function query(string $q): int { $GLOBALS['deleted'][] = $GLOBALS['blog'] . ':transients'; return 0; }
+};
+
 require __DIR__ . '/../uninstall.php';
 
 $expected = ['user:bundle_pro_banner_dismissed'];
 foreach ([1, 2, 3] as $site) {
-    array_push($expected, "{$site}:bundle_settings", "{$site}:bundle_db_version", "{$site}:meta:_bundle_definition");
+    array_push($expected, "{$site}:bundle_settings", "{$site}:bundle_db_version", "{$site}:meta:_bundle_definition", "{$site}:transients");
 }
 sort($expected);
 sort($deleted);

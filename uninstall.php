@@ -27,6 +27,16 @@ function bundle_uninstall_cleanup(bool $drop_shared): void
     delete_option('bundle_settings');
     delete_option('bundle_db_version');
 
+    // The skipped-products notice transient is per user (bundle_skipped_variable_
+    // plus the user ID), so it is matched by prefix; the timeout twin goes too.
+    global $wpdb;
+    // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+    $wpdb->query($wpdb->prepare(
+        "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s OR option_name LIKE %s",
+        $wpdb->esc_like('_transient_bundle_skipped_variable_') . '%',
+        $wpdb->esc_like('_transient_timeout_bundle_skipped_variable_') . '%'
+    ));
+
     // Per-product bundle definitions, stored as the `_bundle_definition` post
     // meta. delete_post_meta_by_key() removes every row for the key in one
     // call; this is the canonical WP helper, so no direct $wpdb query is needed.
