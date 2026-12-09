@@ -33,8 +33,8 @@ return [
             'pl' => ['title' => 'Ceny stopniowane', 'desc' => 'Rabaty rosną wraz z liczbą kompletnych zestawów pakietu, reguły w panelu produktu, tabela na karcie produktu.'],
         ],
         [
-            'en' => ['title' => 'Mix-and-match', 'desc' => 'Let customers pick a set number of products from a curated pool, the main product is always included.'],
-            'pl' => ['title' => 'Zestaw do skomponowania', 'desc' => 'Klient wybiera określoną liczbę produktów z puli, główny produkt zawsze w zestawie, reszta do wyboru na karcie produktu.'],
+            'en' => ['title' => 'Mix-and-match', 'desc' => 'Let customers pick a set number of products from a curated pool, the main product is always included. The free percentage discount applies only when the pick quantity covers the whole pool; use fixed bundle pricing to discount a smaller pick.'],
+            'pl' => ['title' => 'Zestaw do skomponowania', 'desc' => 'Klient wybiera określoną liczbę produktów z puli, główny produkt zawsze w zestawie. Rabat procentowy z darmowego Bundaro działa tylko przy wyborze całej puli; na mniejszy wybór ustaw stałą cenę pakietu.'],
         ],
         [
             'en' => ['title' => 'Bundaro analytics', 'desc' => 'Track views, add-to-cart, conversions and attributed revenue per bundle, WooCommerce > Bundle Analytics.'],
