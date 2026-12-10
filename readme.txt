@@ -4,7 +4,7 @@ Tags: bundles, bundle, product bundles, woocommerce product bundle, frequently b
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.14
+Stable tag: 1.1.15
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -127,6 +127,9 @@ Bundaro is fully translatable and ships the `bundaro.pot` template. Translations
 Bundaro stores its settings and each product's bundle definition in your WordPress database; it stores no personal data, sets no cookies and sends nothing off-site. Full details: [plogins.com/bundaro/privacy/](https://plogins.com/bundaro/privacy/)
 
 == Changelog ==
+
+= 1.1.15 =
+* PRO upsell cards synced with the registry descriptions.
 
 = 1.1.14 =
 * Fixed: deleting the plugin left the short-lived "skipped products" notice data in the database. It is removed now.
